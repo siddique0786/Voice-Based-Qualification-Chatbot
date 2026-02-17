@@ -88,7 +88,7 @@ no, nope, nah, not, never, nahi, na
 ### 1️⃣ Clone Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
+git clone https://github.com/siddique0786/Voice-Based-Qualification-Chatbot.git
 cd YOUR_REPO_NAME
 ```
 
