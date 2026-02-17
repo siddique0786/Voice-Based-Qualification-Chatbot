@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+streamlit
+openai-whisper
+gtts
+python-multipart
+requests
+streamlit-audiorecorder
