@@ -85,6 +85,9 @@ if len(audio) > 0:
         st.session_state.step = 0
         st.session_state.answers = []
         st.session_state.greeted = None
+    if "latency" in res:
+        st.write("⏱ Latency Details:")
+        st.json(res["latency"])
     else:
         st.session_state.step = res["next_step"]
         st.session_state.answers = res["answers"]
